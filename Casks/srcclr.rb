@@ -1,6 +1,6 @@
 cask "srcclr" do
-  version "3.8.125"
-  sha256 "ec0b77384311889cccff4ac3d92922148369f155282e452b92662b8d2907d027"
+  version "3.8.126"
+  sha256 "1beffad37835fc6c295eb7f830ce630e4c9f8c1e7066a1a4fb29539db26b65d5"
 
   url "https://download.srcclr.com/srcclr-#{version}-macosx.tgz"
   name "srcclr"
